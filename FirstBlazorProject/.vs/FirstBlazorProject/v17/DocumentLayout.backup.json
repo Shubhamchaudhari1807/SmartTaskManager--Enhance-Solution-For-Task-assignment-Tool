@@ -1,0 +1,399 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\firstblazorproject.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\firstblazorproject.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\pages\\tasks.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\pages\\tasks.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\models\\flexibleenumconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\models\\flexibleenumconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\mock-api\\db.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\mock-api\\db.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\pages\\taskdetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\pages\\taskdetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\shared\\confirmdialog.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\shared\\confirmdialog.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\models\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\models\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\pages\\taskcreateedit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\pages\\taskcreateedit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|d:\\dotnetproject\\dotnetproject\\firstblazorproject\\firstblazorproject.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AECBEB44-F535-470A-8FB5-3EDA980F6E0C}|FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj|solutionrelative:firstblazorproject.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a34b1c5d-6d37-4a0c-a8b0-99f8e8158b48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tasks.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\Tasks.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Pages\\Tasks.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\Tasks.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Pages\\Tasks.razor",
+              "ViewState": "AgIAAEUAAAAAAAAAAADgv0wAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T13:17:31.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConfirmDialog.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Shared\\ConfirmDialog.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Shared\\ConfirmDialog.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Shared\\ConfirmDialog.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Shared\\ConfirmDialog.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T13:07:35.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FirstBlazorProject.Client.csproj",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj",
+              "RelativeToolTip": "FirstBlazorProject.Client\\FirstBlazorProject.Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T13:02:24.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Program.cs",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Program.cs",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Program.cs",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:32:06.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "FirstBlazorProject.Client\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-07T14:13:17.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FlexibleEnumConverter.cs",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Models\\FlexibleEnumConverter.cs",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Models\\FlexibleEnumConverter.cs",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Models\\FlexibleEnumConverter.cs",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Models\\FlexibleEnumConverter.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T14:23:02.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Shared\\MainLayout.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Shared\\MainLayout.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Shared\\MainLayout.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Shared\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T13:05:22.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Shared\\NavMenu.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Shared\\NavMenu.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Shared\\NavMenu.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Shared\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T13:06:39.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskDetails.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\TaskDetails.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Pages\\TaskDetails.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\TaskDetails.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Pages\\TaskDetails.razor",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwCQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T13:28:06.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T13:00:59.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TaskModel.cs",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Models\\TaskModel.cs",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Models\\TaskModel.cs",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Models\\TaskModel.cs",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Models\\TaskModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:08:45.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Services\\TaskService.cs",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Services\\TaskService.cs",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Services\\TaskService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:46:13.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Layout\\MainLayout.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T12:33:43.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\wwwroot\\index.html",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\wwwroot\\index.html",
+              "RelativeToolTip": "FirstBlazorProject.Client\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-06T12:41:10.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "db.json",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\mock-api\\db.json",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\mock-api\\db.json",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\mock-api\\db.json",
+              "RelativeToolTip": "FirstBlazorProject.Client\\mock-api\\db.json",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvykAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T13:38:22.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Pages\\Index.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\Index.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T13:15:30.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Pages\\Home.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\Home.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T12:33:53.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\_Imports.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\_Imports.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\_Imports.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T12:33:36.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskCreateEdit.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\TaskCreateEdit.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Pages\\TaskCreateEdit.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\TaskCreateEdit.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Pages\\TaskCreateEdit.razor",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAADkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T13:21:00.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Services\\ITaskService.cs",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Services\\ITaskService.cs",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Services\\ITaskService.cs",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Services\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:44:55.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\App.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\App.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\App.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\App.razor",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T12:33:38.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "FirstBlazorProject.Client\\Pages\\Counter.razor",
+              "ToolTip": "D:\\DotnetProject\\DotnetProject\\FirstBlazorProject\\FirstBlazorProject.Client\\Pages\\Counter.razor",
+              "RelativeToolTip": "FirstBlazorProject.Client\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T18:11:58.418Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

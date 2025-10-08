@@ -1,0 +1,74 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Fix plumbing",
+      "description": "Fix leaking pipe in room 101",
+      "assignedTo": "Anita",
+      "dueDate": "2025-10-12T00:00:00Z",
+      "priority": "High",
+      "status": "Pending",
+      "createdAt": "2025-10-05T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Prepare presentation",
+      "description": "Slides for Monday meeting",
+      "assignedTo": "Ravi",
+      "dueDate": "2025-10-09T00:00:00Z",
+      "priority": "Medium",
+      "status": "InProgress",
+      "createdAt": "2025-10-04T00:00:00Z"
+    },
+    {
+      "id": "0",
+      "title": "Hi  Java Learning",
+      "description": "Java is best",
+      "assignedTo": "Jayesh",
+      "dueDate": "2025-10-13T18:59:56.17Z",
+      "priority": 1,
+      "status": 1,
+      "createdAt": "2025-10-06T18:59:56.17Z"
+    },
+    {
+      "id": "0",
+      "title": "Learning  java  feeling good",
+      "description": "java is  good to learn",
+      "assignedTo": "Shubham Bhai",
+      "dueDate": "2025-10-13T19:16:01.959Z",
+      "priority": 3,
+      "status": 1,
+      "createdAt": "2025-10-06T19:16:01.959Z"
+    },
+    {
+      "id": 0,
+      "title": "SHubham Is  Learning Java and  C# both",
+      "description": "Java And  C# is  both are  good Language ",
+      "assignedTo": "Jayesh",
+      "dueDate": "2025-10-14T13:34:41.062Z",
+      "priority": 3,
+      "status": 1,
+      "createdAt": "2025-10-07T13:34:41.062Z"
+    },
+    {
+      "id": 3,
+      "title": "Developement Learning",
+      "description": "Development Learning is  must  to  do  for  CSE  student",
+      "assignedTo": "Shubhu",
+      "dueDate": "2025-10-14T14:25:44.954Z",
+      "priority": "Medium",
+      "status": "InProgress",
+      "createdAt": "2025-10-07T14:25:44.954Z"
+    },
+    {
+      "id": 4,
+      "title": "Complete graduation In Computer Science ",
+      "description": "Its  Done ",
+      "assignedTo": "Shubham Chaudhari",
+      "dueDate": "2025-06-15T00:00:00",
+      "priority": "Critical",
+      "status": "Completed",
+      "createdAt": "2025-10-07T14:27:12.394Z"
+    }
+  ]
+}

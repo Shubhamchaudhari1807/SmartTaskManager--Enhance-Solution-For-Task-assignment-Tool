@@ -1,0 +1,23 @@
+﻿<Router AppAssembly="@typeof(App).Assembly">
+    <Found Context="routeData">
+        <!-- Renders the matched page and wraps it with MainLayout -->
+        <RouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)" />
+
+        <!-- Accessibility: moves focus to first <h1> on each page -->
+        <FocusOnNavigate RouteData="@routeData" Selector="h1" />
+    </Found>
+
+    <NotFound>
+        <!-- Sets browser tab title for 404 pages -->
+        <PageTitle>Not Found</PageTitle>
+
+        <!-- Renders a friendly message inside MainLayout -->
+        <LayoutView Layout="@typeof(MainLayout)">
+            <div class="text-center m-4">
+                <h3 class="text-danger">404 — Page Not Found</h3>
+                <p role="alert">Sorry, there's nothing at this address.</p>
+                <a href="/" class="btn btn-primary mt-3">Go Back Home</a>
+            </div>
+        </LayoutView>
+    </NotFound>
+</Router>

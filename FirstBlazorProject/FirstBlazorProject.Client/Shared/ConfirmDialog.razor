@@ -1,0 +1,24 @@
+﻿@code {
+    [Parameter] public string Title { get; set; } = "Confirm";
+    [Parameter] public string Message { get; set; } = "Are you sure?";
+    [Parameter] public EventCallback<bool> OnClose { get; set; }
+
+    async Task Confirm(bool result) => await OnClose.InvokeAsync(result);
+}
+
+<div class="modal" tabindex="-1" style="display:block; background: rgba(0,0,0,0.5);">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">@Title</h5>
+            </div>
+            <div class="modal-body">
+                <p>@Message</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" @onclick="() => Confirm(false)">Cancel</button>
+                <button class="btn btn-danger" @onclick="() => Confirm(true)">Delete</button>
+            </div>
+        </div>
+    </div>
+</div>

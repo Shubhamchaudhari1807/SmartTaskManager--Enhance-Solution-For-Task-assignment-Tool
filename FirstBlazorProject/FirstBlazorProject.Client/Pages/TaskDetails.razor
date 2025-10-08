@@ -1,0 +1,46 @@
+﻿@page "/task/{Id:int}"
+@inject FirstBlazorProject.Client.Services.ITaskService TaskService
+@inject NavigationManager NavigationManager
+
+<h3>Task Details</h3>
+
+@if (isLoading)
+{
+    <div>Loading...</div>
+}
+else if (task == null)
+{
+    <div class="alert alert-warning">Task not found.</div>
+}
+else
+{
+    <div class="card">
+        <div class="card-body">
+            <h5>@task.Title <small class="text-muted">(@task.Priority)</small></h5>
+            <p>@task.Description</p>
+            <p><strong>Assigned To:</strong> @task.AssignedTo</p>
+            <p><strong>Due:</strong> @(task.DueDate?.ToLocalTime().ToString("yyyy-MM-dd") ?? "-")</p>
+            <p><strong>Status:</strong> @task.Status</p>
+
+            <a class="btn btn-outline-primary" href="@($"task-edit/{task.Id}")">Edit</a>
+            <a class="btn btn-secondary ms-2" href="tasks">Back</a>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <h5>Comments (local placeholder)</h5>
+        <p><em>Comments require backend support. You can extend TaskService with a /comments endpoint.</em></p>
+    </div>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+    private FirstBlazorProject.Client.Models.TaskModel task;
+    private bool isLoading = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        task = await TaskService.GetByIdAsync(Id);
+        isLoading = false;
+    }
+}
